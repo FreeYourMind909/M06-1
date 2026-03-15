@@ -182,11 +182,3 @@ Course Materials – IBM 3202 Market Analysis and Control
 Quarto Documentation – https://quarto.org  
 Tidyverse Documentation – https://www.tidyverse.org  
 Revealjs Documentation – https://revealjs.com
-
-echo "# website-proposal" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin git@github.com:FreeYourMind909/website-proposal.git
-git push -u origin main

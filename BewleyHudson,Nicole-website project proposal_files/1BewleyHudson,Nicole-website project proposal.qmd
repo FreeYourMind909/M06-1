@@ -4,28 +4,24 @@ subtitle: "Proposal Presentation"
 author: "Nicole Bewley-Hudson"
 institute: "IBM 3202, Cal Poly Pomona"
 date: today
-format: 
+format:
   revealjs:
-    theme: styles.scss
+    theme: black
+    slide-number: true
     center: false
     width: 1600
     height: 900
-    footer: My Website Portfolio
+    footer: "My Website Portfolio"
     transition: slide
     transition-speed: default
     incremental: false
     toc: true
     toc-depth: 1
-    slide-number: true
     scrollable: true
     smaller: true
     code-fold: false
     code-overflow: wrap
-    number-sections: false
-    number-depth: 5
-    embed-resources: true
-    css: styles.css
-editor: source
+editor: visual
 execute:
   echo: true
   freeze: auto
@@ -40,7 +36,6 @@ Welcome to my portfolio website proposal for IBM 3202: Market Analysis and Contr
 The purpose of this website is to showcase the projects and analytical skills I developed throughout this course using R, Quarto, and data analytics tools. The website will function as a professional portfolio demonstrating my ability to perform data wrangling, create data visualizations, build dashboards, and communicate insights using reproducible reports.
 
 Each section of the website will highlight assignments completed during the course, including data visualization projects, data wrangling exercises, interactive presentations, and analytics tools used to analyze marketing data.
-
 
 # My Website Plan
 
@@ -58,14 +53,9 @@ My homepage will introduce who I am and provide an overview of the analytical sk
 
 The homepage will include:
 
-• A brief professional introduction  
-• My academic background and career interests  
-• Key skills developed in the course including:
-  - Data wrangling using the tidyverse
-  - Data visualization using ggplot2
-  - Reproducible reports using Quarto
-  - Interactive presentations using Revealjs
-  - Marketing analytics tools such as Google Analytics
+• A brief professional introduction\
+• My academic background and career interests\
+• Key skills developed in the course including: - Data wrangling using the tidyverse - Data visualization using ggplot2 - Reproducible reports using Quarto - Interactive presentations using Revealjs - Marketing analytics tools such as Google Analytics
 
 The homepage will also provide navigation links to the different sections of the portfolio website.
 
@@ -77,13 +67,13 @@ This section of the website will showcase projects and assignments completed thr
 
 Examples of projects that will be included:
 
-• Data Visualization Projects  
+• Data Visualization Projects\
 Assignments focused on building visualizations using ggplot2 and the grammar of graphics to communicate insights from data.
 
-• Data Wrangling Projects  
+• Data Wrangling Projects\
 Exercises involving cleaning, transforming, and joining datasets using dplyr and tidyr.
 
-• Advanced Data Wrangling Concepts  
+• Advanced Data Wrangling Concepts\
 Projects demonstrating relational joins, conditional variables using case_when(), and applying functions across columns using across().
 
 Each project page will include explanations of the analysis process, visualizations created from the data, and interpretations of the results. This will allow viewers to understand the analytical workflow and the insights derived from the data.
@@ -100,9 +90,9 @@ This page will showcase dashboards created from course assignments that present 
 
 The dashboards will include:
 
-- visual summaries of marketing performance
-- trends and patterns in data
-- key metrics displayed in charts and tables
+-   visual summaries of marketing performance
+-   trends and patterns in data
+-   key metrics displayed in charts and tables
 
 These dashboards will demonstrate how raw data can be transformed into meaningful insights that support business decision-making. The interactive nature of the dashboards will allow viewers to explore the data and understand the insights in a more engaging way.
 
@@ -118,13 +108,12 @@ Revealjs presentations allow analytical results to be displayed directly in a we
 
 The presentation will include:
 
-- data analysis examples
-- visualizations created from course assignments
-- explanations of analytical results
-- interactive slide navigation
+-   data analysis examples
+-   visualizations created from course assignments
+-   explanations of analytical results
+-   interactive slide navigation
 
 Using Revealjs helps present analytical work in a professional format that can easily be shared online.
-
 
 # Website Analytics
 
@@ -136,12 +125,11 @@ This page will analyze traffic to the website using Google Analytics.
 
 The analytics section will include:
 
-- website traffic statistics
-- visitor engagement metrics
-- patterns in how users interact with the website
+-   website traffic statistics
+-   visitor engagement metrics
+-   patterns in how users interact with the website
 
 The goal of this page is to demonstrate how analytics tools can be used to evaluate website performance and understand user behavior.
-
 
 # Revealjs Features Demonstration
 
@@ -150,16 +138,14 @@ The goal of this page is to demonstrate how analytics tools can be used to evalu
 This slide demonstrates several Revealjs features that were used when building the presentation in Quarto. These features help improve navigation, organization, and presentation clarity when sharing analytical results online.
 
 ::: incremental
-
-- Table of contents
-- Slide numbers
-- Columns layout
-- Speaker notes
-- Footer
-- Slide navigation
-- Incremental content display
-- embedded code and visualizations
-
+-   Table of contents
+-   Slide numbers
+-   Columns layout
+-   Speaker notes
+-   Footer
+-   Slide navigation
+-   Incremental content display
+-   embedded code and visualizations
 :::
 
 These features help make the presentation more interactive and easier for viewers to follow. Revealjs allows presentations to function directly inside a web browser, which makes it a powerful tool for sharing analytical work and data storytelling online.
@@ -178,11 +164,11 @@ Then, I organized the main pages.
 
 Finally, I designed the presentation layout.
 
----
+------------------------------------------------------------------------
 
 # References
 
-Course Materials – IBM 3202 Market Analysis and Control  
-Quarto Documentation – https://quarto.org  
-Tidyverse Documentation – https://www.tidyverse.org  
+Course Materials – IBM 3202 Market Analysis and Control\
+Quarto Documentation – https://quarto.org\
+Tidyverse Documentation – https://www.tidyverse.org\
 Revealjs Documentation – https://revealjs.com
